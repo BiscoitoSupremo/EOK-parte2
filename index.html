@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" href="android-chrome-192x192.png" type="image/x-icon">
+
+</head>
+<body>
+  <div class="container" id="container">
+    <h1>Susurro da Calamidade</h1>
+    <p>Arme-se com sabedoria</p>
+    <div class="symbols">
+      <div class="symbol" onclick="chooseSymbol(this)">
+        <img src="arma.png" alt="Símbolo 1">
+      </div>
+      <div class="symbol" onclick="chooseSymbol(this)">
+        <img src="pensar.png" alt="Símbolo 2">
+      </div>
+      <div class="symbol" onclick="chooseSymbol(this)">
+        <img src="temer.png" alt="Símbolo 3">
+      </div>
+    </div>
+
+    <div id="invite">
+      <p>Tempos belos já se foram.. Fortes tempestades já se acalmaram..</p>
+      <p> mas o que está por vir, não foi rolado por um dado, mas sim por fortes escolhas.</p>
+      <button class="btn" onclick="acceptInvite()">ACEITAR O DESTINO</button>
+    </div>
+  </div>
+
+  <div id="final-scene">você acendeu</div>
+<audio id="bg-audio" src="fundo.mp3" loop></audio>
+<audio id="click-audio" src="simbolo.wav"></audio>
+<audio id="accept-audio" src="acender.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
